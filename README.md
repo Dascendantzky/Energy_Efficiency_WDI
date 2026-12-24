@@ -1,9 +1,5 @@
 # Efficiency First: Smarter Energy, Stronger Economy
 
-Data visualization and analysis of how energy use connects to economic growth and public health across 200+ countries, built for the **ASA Data Quest** competition.
-
-**Author:** Muhammad Zaky Taj Aldien
-
 ## Overview
 
 Using World Bank WDI data (1990 to 2024), this project asks what the energy transition really means for growth and health, and where policy should focus first. It covers 12 indicators in three groups:
